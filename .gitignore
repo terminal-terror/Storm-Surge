@@ -1,0 +1,30 @@
+# Ignore dependencies
+node_modules/
+package-lock.json
+
+# Ignore environment variables
+.env
+.env.local
+
+# System files
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Build and artifacts
+dist/
+build/
+*.o
+*.pyc
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.packages
+pubspec.lock
+
+# IDE
+.idea/
+*.iml
+.gradle/
